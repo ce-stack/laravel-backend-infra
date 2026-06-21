@@ -1,0 +1,20 @@
+project_name = "laravel-orders"
+environment  = "dev"
+aws_region   = "eu-central-1"
+
+allowed_bucket_actions = [
+  "s3:GetObject",
+  "s3:PutObject"
+]
+
+db_name              = "laravel_orders"
+db_username          = "appuser"
+db_password          = "change-me"
+db_instance_class    = "db.t3.micro"
+db_allocated_storage = 20
+mysql_engine_version = "8.0"
+
+redis_node_type      = "cache.t3.micro"
+redis_engine_version = "7.0"
+
+cloudwatch_retention_days = 14

@@ -1,0 +1,19 @@
+# Terraform local files
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+
+# Terraform variables with secrets
+terraform.tfvars
+*.auto.tfvars
+environments/*.tfvars
+
+# Terraform plan files
+tfplan
+*.tfplan
+
+# OS / Editor
+.DS_Store
+.vscode/
